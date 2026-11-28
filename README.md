@@ -23,7 +23,7 @@
 **Terminal output of a run**
 ![Terminal](screenshots/terminal.png)
 
-**Google Sheet receiving new listings (personal details hidden)**
+**Google Sheet receiving new listings**
 ![Sheet](screenshots/sheet.png)
 
 **Scheduled cloud run (GitHub Actions)**
